@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  color: black;
+  padding: 15px 50px;
+ 
+ 
+}
+
+/* Logo */
+.logo img {
+    height: 100px;
+    width: 80%;
+    object-fit: contain;
+}
+
+.logo a{
+    text-decoration: none; 
+    color: black; 
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  
+  font-size: 22px;  
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+}
+
+
+nav ul button {
+    padding: 10px 30px 10px 30px;
+    border-radius: 10px;
+    background-color: #ffc800;
+    color: #8c05c1;
+    border: none;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    
+}
+
+/* ===============================
+   WHY IT MATTERS – HERO SECTION
+================================ */
+
+.main-hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: #000;
+    overflow: hidden;
+}
+
+/* Mobile video */
+.hero-video-section {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-video-mob {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlapping white card */
+.overlap-card {
+    position: relative;
+    max-width: 1100px;
+    margin: -120px auto 60px;
+    background: #ffffff;
+    border-radius: 24px;
+    padding: 60px 40px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    z-index: 5;
+    margin-top: -90;
+}
+
+/* Section title */
+.section-main-title {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 50px;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(90deg, #7b2ff7, #9f5cff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Grid layout */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+/* Feature card */
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+}
+
+/* Icon */
+.feature-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+
+.feature-icon img {
+    width: 100%;
+    height: auto;
+}
+
+/* Text */
+.feature-description {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    max-width: 260px;
+}
+
+/* Icon subtle animation */
+.vibr_img {
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover .vibr_img {
+    transform: translateY(-6px);
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+
+
+.main-hero {
+    background-color: #fff;
+}
